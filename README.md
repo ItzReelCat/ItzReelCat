@@ -1,26 +1,25 @@
-<p align="center">🩵 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 🤍</p>
+<p align="center"><img src="./divider.svg" alt="Blue white pink gradient" width="100%" /></p>
 
 <p align="center"><b>ItzcaTReal.｜魚乾bycat</b><br />
-你好喵 &gt;w&lt;</p>
+你好 &gt;w&lt;</p>
 
-## Building...
+## 🩵 Building...
 
-- **Windows 11 Native UI Architecture & Composition Research** 喵
-- **Minecraft Paper Plugins** 喵
-- **湊白貓 · Four-Agent AI Workstation**（四大 AI 整合開發中）喵
+- **Windows 11 Native UI Architecture & Composition Research**
+- **Minecraft Paper Plugins**
+- **湊白貓 · Multi-Agent AI Workstation**
 
-## Learning...
+## 🩷 Learning...
 
-- **Win32 API / C++ / DLL Architecture / DWM / XAML UI** 喵
-- **Windows Internals / Credential Provider Research** 喵
-- **VirtualBox / Windows Virtual Machines / Snapshots** 喵
-- **Local AI / LM Studio / LLM Inference / ComfyUI** 喵
-- **Multi-Agent Workflows / MCP / API Integration** 喵
-- **Java / Paper API / YAML / Resource Packs** 喵
-- **JavaScript / Node.js / HTML & CSS / Git & GitHub** 喵
+- **Win32 API / C++ / DLL Architecture / DWM / XAML UI**
+- **Windows Internals / Credential Provider Research / VirtualBox**
+- **Local AI / LM Studio / LLM Inference / ComfyUI**
+- **Multi-Agent Workflows / MCP / API Integration**
 
-## Dev Notes
+## 🤍 Dev Notes
 
-腦子一抽就做了喵 快餵我token喵!!!
+腦子一抽就做了 快餵我token!!!
 
-<p align="center">🤍 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 🩵</p>
+<p align="center"><img src="./divider.svg" alt="Blue white pink gradient" width="100%" /></p>
+
+<p align="center">meow :3</p>
