@@ -1,29 +1,26 @@
-<p align="center"><img src="./banner.svg" alt="BYAKUYA — Build cute. Build useful. Keep learning." width="100%" /></p>
+<p align="center">🩵 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 🤍</p>
 
-<p align="center"><b>白貓 · Byakuya</b><br />
-Small tools, pastel interfaces, and playful game experiences.<br />
-喜歡藍粉色介面，把想法變成可以實際使用的工具。🐾</p>
+<p align="center"><b>ItzcaTReal.｜魚乾bycat</b><br />
+你好喵 &gt;w&lt;</p>
 
----
+## Building...
 
-### 💻 What I'm building / 目前的作品
+- **Windows 11 Native UI Architecture & Composition Research** 喵
+- **Minecraft Paper Plugins** 喵
+- **湊白貓 · Four-Agent AI Workstation**（四大 AI 整合開發中）喵
 
-| Project | Focus | Status |
-| :--- | :--- | :--- |
-| 🩵 **Byakuya Workstation** | Local task management, AI role handoff and review | Prototype · development ongoing |
-| 🩷 **Byakuya Desktop** | Smooth pastel cursor trails and Windows UI experiments | Local prototype |
-| 🐾 **Paper Plugins** | Custom items, animations and small server utilities | Build tests · gameplay testing pending |
-| 🎫 **Discord Ticket Bot** | Private ticket channels, closing and inactivity reminders | Offline tests passed · live setup pending |
+## Learning...
 
-### 🌸 Exploring / 正在學習
+- **Win32 API / C++ / DLL Architecture / DWM / XAML UI** 喵
+- **Windows Internals / Credential Provider Research** 喵
+- **VirtualBox / Windows Virtual Machines / Snapshots** 喵
+- **Local AI / LM Studio / LLM Inference / ComfyUI** 喵
+- **Multi-Agent Workflows / MCP / API Integration** 喵
+- **Java / Paper API / YAML / Resource Packs** 喵
+- **JavaScript / Node.js / HTML & CSS / Git & GitHub** 喵
 
-- **Java & Paper** — game-server plugins and configuration
-- **JavaScript / Node.js** — local tools and Discord bot development
-- **Windows UI** — C++, visual design, responsive interfaces
-- **AI-assisted development** — planning, implementation, testing and iteration
+## Dev Notes
 
-### ✨ Development notes
+腦子一抽就做了喵 快餵我token喵!!!
 
-I enjoy experimenting with prototypes and documenting what works, what still needs testing, and what I learn along the way. Projects use AI-assisted development where appropriate; live releases and test results will be labeled clearly.
-
-<p align="center">🩵 &nbsp; Learn by building &nbsp; • &nbsp; Build by learning &nbsp; 🩷</p>
+<p align="center">🤍 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 🩵</p>
