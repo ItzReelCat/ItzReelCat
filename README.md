@@ -7,8 +7,8 @@
 ## 🩵 Building...
 
 - **[Windows 11 Native UI Architecture & Composition Research](https://github.com/ItzReelCat/Byakuya-Win11-SignIn)** — customizable sign-in UI prototype
-- **[File Finder](https://github.com/ItzReelCat/File-Finder)** — local file indexing and fast search for Windows
-- **MPaper Plugins** — custom items and gameplay mechanics
+
+- **MCPaper Plugins** — custom items and gameplay mechanics
 - **湊白貓 ·  Workstation**
 
 
