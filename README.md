@@ -8,16 +8,11 @@
 
 - **[Windows 11 Native UI Architecture & Composition Research](https://github.com/ItzReelCat/Byakuya-Win11-SignIn)** — customizable sign-in UI prototype
 - **[File Finder](https://github.com/ItzReelCat/File-Finder)** — local file indexing and fast search for Windows
-- **Minecraft Paper Plugins** — custom items and gameplay mechanics
-- **湊白貓 · Multi-Agent AI Workstation**
+- **MPaper Plugins** — custom items and gameplay mechanics
+- **湊白貓 ·  Workstation**
 
-## 🩷 Tech Stack
 
-- **Java** · Paper API · Maven · YAML
-- **C++** · Win32 API · GDI+ · DLL
-- **C#** · .NET · WinForms
-- **JavaScript** · Node.js · HTML/CSS
-- **Git** · GitHub
+-meow :3
 
 ## 🤍 Research & Learning...
 
@@ -27,7 +22,7 @@
 
 ## 🩵 Dev Notes
 
-腦子一抽就做了 快餵我token!!!
+餵我token喵!!!
 
 <p align="center"><img src="./divider.svg" alt="Blue white pink gradient" width="100%" /></p>
 
